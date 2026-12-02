@@ -27,7 +27,7 @@ Automação em Python que consulta a série oficial do **IGP-M (FGV)** diretamen
 1. Clone o repositório:
 
 ```bash
-git clone [https://github.com/st4rk1503/indice-igpm-diario.git](https://github.com/st4rk1503/indice-igpm-diario.git)
+git clone https://github.com/st4rk1503/indice-igpm-diario.git
 cd indice-igpm-diario
 ```
 
